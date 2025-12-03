@@ -1,0 +1,2664 @@
+{
+    "result": {
+        "fields": {
+            "id": {
+                "type": "integer",
+                "isRequired": false,
+                "isReadOnly": true,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": false,
+                "title": "ID",
+                "upperName": "ID"
+            },
+            "title": {
+                "type": "string",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": false,
+                "title": "Nombre",
+                "upperName": "TITLE"
+            },
+            "xmlId": {
+                "type": "string",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": false,
+                "title": "ID externo",
+                "upperName": "XML_ID"
+            },
+            "createdTime": {
+                "type": "datetime",
+                "isRequired": false,
+                "isReadOnly": true,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": false,
+                "title": "Creado el",
+                "upperName": "CREATED_TIME"
+            },
+            "updatedTime": {
+                "type": "datetime",
+                "isRequired": false,
+                "isReadOnly": true,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": false,
+                "title": "Actualizado el",
+                "upperName": "UPDATED_TIME"
+            },
+            "createdBy": {
+                "type": "user",
+                "isRequired": false,
+                "isReadOnly": true,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": false,
+                "title": "Creado por",
+                "upperName": "CREATED_BY"
+            },
+            "updatedBy": {
+                "type": "user",
+                "isRequired": false,
+                "isReadOnly": true,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": false,
+                "title": "Actualizado por",
+                "upperName": "UPDATED_BY"
+            },
+            "assignedById": {
+                "type": "user",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": false,
+                "title": "Persona responsable",
+                "upperName": "ASSIGNED_BY_ID"
+            },
+            "opened": {
+                "type": "boolean",
+                "isRequired": true,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": false,
+                "title": "Disponible para todos",
+                "upperName": "OPENED"
+            },
+            "webformId": {
+                "type": "integer",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": false,
+                "title": "Creado por el formulario del CRM",
+                "upperName": "WEBFORM_ID"
+            },
+            "lastCommunicationTime": {
+                "type": "string",
+                "isRequired": false,
+                "isReadOnly": true,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": false,
+                "title": "Último contacto",
+                "upperName": "LAST_COMMUNICATION_TIME"
+            },
+            "companyId": {
+                "type": "crm_company",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": false,
+                "title": "Compañía",
+                "settings": {
+                    "parentEntityTypeId": 4
+                },
+                "upperName": "COMPANY_ID"
+            },
+            "contactId": {
+                "type": "crm_contact",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": false,
+                "isDeprecated": true,
+                "title": "Contacto",
+                "upperName": "CONTACT_ID"
+            },
+            "contactIds": {
+                "type": "crm_contact",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": true,
+                "isDynamic": false,
+                "title": "CONTACT_IDS",
+                "upperName": "CONTACT_IDS"
+            },
+            "contacts": {
+                "type": "crm_contact",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": true,
+                "isDynamic": false,
+                "title": "CONTACTS",
+                "upperName": "CONTACTS"
+            },
+            "observers": {
+                "type": "user",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": true,
+                "isDynamic": false,
+                "title": "Observadores",
+                "upperName": "OBSERVERS"
+            },
+            "categoryId": {
+                "type": "crm_category",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": false,
+                "title": "Pipeline",
+                "upperName": "CATEGORY_ID"
+            },
+            "movedTime": {
+                "type": "datetime",
+                "isRequired": false,
+                "isReadOnly": true,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": false,
+                "title": "Fecha de cambio de la etapa",
+                "upperName": "MOVED_TIME"
+            },
+            "movedBy": {
+                "type": "user",
+                "isRequired": false,
+                "isReadOnly": true,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": false,
+                "title": "Etapa cambiada por",
+                "upperName": "MOVED_BY"
+            },
+            "stageId": {
+                "type": "crm_status",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": false,
+                "statusType": "DYNAMIC_1036_STAGE_38",
+                "title": "Etapa",
+                "upperName": "STAGE_ID"
+            },
+            "previousStageId": {
+                "type": "crm_status",
+                "isRequired": false,
+                "isReadOnly": true,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": false,
+                "statusType": "DYNAMIC_1036_STAGE_38",
+                "title": "Etapa anterior",
+                "upperName": "PREVIOUS_STAGE_ID"
+            },
+            "sourceId": {
+                "type": "crm_status",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": false,
+                "statusType": "SOURCE",
+                "title": "Origen",
+                "upperName": "SOURCE_ID"
+            },
+            "sourceDescription": {
+                "type": "text",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": false,
+                "title": "Información de la fuente",
+                "upperName": "SOURCE_DESCRIPTION"
+            },
+            "lastActivityBy": {
+                "type": "user",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": false,
+                "title": "Última actividad en el timeline agregada por",
+                "upperName": "LAST_ACTIVITY_BY"
+            },
+            "lastActivityTime": {
+                "type": "datetime",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": false,
+                "title": "Última actualización en",
+                "upperName": "LAST_ACTIVITY_TIME"
+            },
+            "parentId1040": {
+                "type": "crm_entity",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": false,
+                "title": "Logística",
+                "settings": {
+                    "parentEntityTypeId": 1040
+                },
+                "upperName": "PARENT_ID_1040"
+            },
+            "lastCommunicationCallTime": {
+                "type": "datetime",
+                "isRequired": false,
+                "isReadOnly": true,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": false,
+                "title": "Última llamada",
+                "upperName": "LAST_COMMUNICATION_CALL_TIME"
+            },
+            "lastCommunicationEmailTime": {
+                "type": "datetime",
+                "isRequired": false,
+                "isReadOnly": true,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": false,
+                "title": "Último correo electrónico",
+                "upperName": "LAST_COMMUNICATION_EMAIL_TIME"
+            },
+            "lastCommunicationImolTime": {
+                "type": "datetime",
+                "isRequired": false,
+                "isReadOnly": true,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": false,
+                "title": "Última conversación en el Canal abierto",
+                "upperName": "LAST_COMMUNICATION_IMOL_TIME"
+            },
+            "lastCommunicationWebformTime": {
+                "type": "datetime",
+                "isRequired": false,
+                "isReadOnly": true,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": false,
+                "title": "Último formulario CRM enviado",
+                "upperName": "LAST_COMMUNICATION_WEBFORM_TIME"
+            },
+            "ufCrm20_1725892864386": {
+                "type": "enumeration",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": true,
+                "items": [
+                    {
+                        "ID": "6948",
+                        "VALUE": "Guatemala"
+                    },
+                    {
+                        "ID": "6950",
+                        "VALUE": "El Salvador"
+                    },
+                    {
+                        "ID": "6952",
+                        "VALUE": "Nicaragua"
+                    },
+                    {
+                        "ID": "6954",
+                        "VALUE": "Honduras"
+                    },
+                    {
+                        "ID": "6958",
+                        "VALUE": "Panamá"
+                    },
+                    {
+                        "ID": "7818",
+                        "VALUE": "Costa Rica"
+                    }
+                ],
+                "title": "País ",
+                "listLabel": "País ",
+                "formLabel": "País ",
+                "filterLabel": "País ",
+                "settings": {
+                    "DISPLAY": "UI",
+                    "LIST_HEIGHT": 1,
+                    "CAPTION_NO_VALUE": "",
+                    "SHOW_NO_VALUE": "Y"
+                },
+                "upperName": "UF_CRM_20_1725892864386"
+            },
+            "ufCrm20_1725893404025": {
+                "type": "enumeration",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": true,
+                "items": [
+                    {
+                        "ID": "6960",
+                        "VALUE": "Alta Verapaz"
+                    },
+                    {
+                        "ID": "6962",
+                        "VALUE": "Baja Verapaz"
+                    },
+                    {
+                        "ID": "6964",
+                        "VALUE": "Chimaltenango"
+                    },
+                    {
+                        "ID": "6966",
+                        "VALUE": "Chiquimula"
+                    },
+                    {
+                        "ID": "6968",
+                        "VALUE": "Guatemala"
+                    },
+                    {
+                        "ID": "6970",
+                        "VALUE": "El Progreso"
+                    },
+                    {
+                        "ID": "6972",
+                        "VALUE": "Escuintla"
+                    },
+                    {
+                        "ID": "6974",
+                        "VALUE": "Huehuetenango"
+                    },
+                    {
+                        "ID": "6976",
+                        "VALUE": "Izabal"
+                    },
+                    {
+                        "ID": "6978",
+                        "VALUE": "Jalapa"
+                    },
+                    {
+                        "ID": "6980",
+                        "VALUE": "Jutiapa"
+                    },
+                    {
+                        "ID": "6982",
+                        "VALUE": "Petén"
+                    },
+                    {
+                        "ID": "6984",
+                        "VALUE": "Quetzaltenango"
+                    },
+                    {
+                        "ID": "6986",
+                        "VALUE": "Quiché"
+                    },
+                    {
+                        "ID": "6988",
+                        "VALUE": "Retalhuleu"
+                    },
+                    {
+                        "ID": "6990",
+                        "VALUE": "Sacatepéquez"
+                    },
+                    {
+                        "ID": "6992",
+                        "VALUE": "San Marcos"
+                    },
+                    {
+                        "ID": "7924",
+                        "VALUE": "Santa Rosa"
+                    },
+                    {
+                        "ID": "6994",
+                        "VALUE": "Sololá"
+                    },
+                    {
+                        "ID": "6996",
+                        "VALUE": "Suchitepéquez"
+                    },
+                    {
+                        "ID": "6998",
+                        "VALUE": "Totonicapán"
+                    },
+                    {
+                        "ID": "7000",
+                        "VALUE": "Zacapa"
+                    }
+                ],
+                "title": "Departamentos Guatemala",
+                "listLabel": "Departamentos Guatemala",
+                "formLabel": "Departamentos Guatemala",
+                "filterLabel": "Departamentos Guatemala",
+                "settings": {
+                    "DISPLAY": "UI",
+                    "LIST_HEIGHT": 1,
+                    "CAPTION_NO_VALUE": "",
+                    "SHOW_NO_VALUE": "Y"
+                },
+                "upperName": "UF_CRM_20_1725893404025"
+            },
+            "ufCrm20_1725893544889": {
+                "type": "enumeration",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": true,
+                "items": [
+                    {
+                        "ID": "7002",
+                        "VALUE": "Alajuela"
+                    },
+                    {
+                        "ID": "7004",
+                        "VALUE": "Cartago"
+                    },
+                    {
+                        "ID": "7006",
+                        "VALUE": "Guanacaste"
+                    },
+                    {
+                        "ID": "7008",
+                        "VALUE": "Heredia"
+                    },
+                    {
+                        "ID": "7010",
+                        "VALUE": "Limón"
+                    },
+                    {
+                        "ID": "7012",
+                        "VALUE": "Puntarenas"
+                    },
+                    {
+                        "ID": "7014",
+                        "VALUE": "San José"
+                    }
+                ],
+                "title": "Provincias Costa Rica",
+                "listLabel": "Provincias Costa Rica",
+                "formLabel": "Provincias Costa Rica",
+                "filterLabel": "Provincias Costa Rica",
+                "settings": {
+                    "DISPLAY": "UI",
+                    "LIST_HEIGHT": 1,
+                    "CAPTION_NO_VALUE": "",
+                    "SHOW_NO_VALUE": "Y"
+                },
+                "upperName": "UF_CRM_20_1725893544889"
+            },
+            "ufCrm20_1725893638029": {
+                "type": "string",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": true,
+                "title": "Dirección completa",
+                "listLabel": "Dirección completa",
+                "formLabel": "Dirección completa",
+                "filterLabel": "Dirección completa",
+                "settings": {
+                    "SIZE": 20,
+                    "ROWS": 1,
+                    "REGEXP": "",
+                    "MIN_LENGTH": 0,
+                    "MAX_LENGTH": 0,
+                    "DEFAULT_VALUE": ""
+                },
+                "upperName": "UF_CRM_20_1725893638029"
+            },
+            "ufCrm20_1725893769994": {
+                "type": "enumeration",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": true,
+                "items": [
+                    {
+                        "ID": "7660",
+                        "VALUE": "Blü Comfort"
+                    },
+                    {
+                        "ID": "7662",
+                        "VALUE": "Comfortex"
+                    },
+                    {
+                        "ID": "7664",
+                        "VALUE": "King Koil"
+                    },
+                    {
+                        "ID": "7666",
+                        "VALUE": "Kingsdown"
+                    },
+                    {
+                        "ID": "7668",
+                        "VALUE": "Olympia"
+                    },
+                    {
+                        "ID": "7670",
+                        "VALUE": "Serta"
+                    },
+                    {
+                        "ID": "7672",
+                        "VALUE": "Tempur"
+                    },
+                    {
+                        "ID": "7674",
+                        "VALUE": "Therapedic"
+                    }
+                ],
+                "title": "Marca de la cama",
+                "listLabel": "Marca de la cama",
+                "formLabel": "Marca de la cama",
+                "filterLabel": "Marca de la cama",
+                "settings": {
+                    "DISPLAY": "UI",
+                    "LIST_HEIGHT": 1,
+                    "CAPTION_NO_VALUE": "",
+                    "SHOW_NO_VALUE": "Y"
+                },
+                "upperName": "UF_CRM_20_1725893769994"
+            },
+            "ufCrm20_1725893797360": {
+                "type": "string",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": true,
+                "title": "Modelo de la cama",
+                "listLabel": "Modelo de la cama",
+                "formLabel": "Modelo de la cama",
+                "filterLabel": "Modelo de la cama",
+                "settings": {
+                    "SIZE": 20,
+                    "ROWS": 1,
+                    "REGEXP": "",
+                    "MIN_LENGTH": 0,
+                    "MAX_LENGTH": 0,
+                    "DEFAULT_VALUE": ""
+                },
+                "upperName": "UF_CRM_20_1725893797360"
+            },
+            "ufCrm20_1725893870387": {
+                "type": "enumeration",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": true,
+                "items": [
+                    {
+                        "ID": "7032",
+                        "VALUE": "Imperial / Individual / Twin"
+                    },
+                    {
+                        "ID": "7034",
+                        "VALUE": "Matrimonial / Full"
+                    },
+                    {
+                        "ID": "7036",
+                        "VALUE": "Queen"
+                    },
+                    {
+                        "ID": "7038",
+                        "VALUE": "King"
+                    },
+                    {
+                        "ID": "7040",
+                        "VALUE": "Tamaño especial"
+                    }
+                ],
+                "title": "Tamaño de la cama",
+                "listLabel": "Tamaño de la cama",
+                "formLabel": "Tamaño de la cama",
+                "filterLabel": "Tamaño de la cama",
+                "settings": {
+                    "DISPLAY": "UI",
+                    "LIST_HEIGHT": 1,
+                    "CAPTION_NO_VALUE": "",
+                    "SHOW_NO_VALUE": "Y"
+                },
+                "upperName": "UF_CRM_20_1725893870387"
+            },
+            "ufCrm20_1725893919292": {
+                "type": "enumeration",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": true,
+                "isDynamic": true,
+                "items": [
+                    {
+                        "ID": "7042",
+                        "VALUE": "Colchón"
+                    },
+                    {
+                        "ID": "7044",
+                        "VALUE": "Base"
+                    },
+                    {
+                        "ID": "7048",
+                        "VALUE": "Cabecera"
+                    },
+                    {
+                        "ID": "7050",
+                        "VALUE": "Accesorios"
+                    }
+                ],
+                "title": "Pieza de reclamo",
+                "listLabel": "Pieza de reclamo",
+                "formLabel": "Pieza de reclamo",
+                "filterLabel": "Pieza de reclamo",
+                "settings": {
+                    "DISPLAY": "CHECKBOX",
+                    "LIST_HEIGHT": 1,
+                    "CAPTION_NO_VALUE": "",
+                    "SHOW_NO_VALUE": "Y"
+                },
+                "upperName": "UF_CRM_20_1725893919292"
+            },
+            "ufCrm20_1725893966779": {
+                "type": "file",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": true,
+                "title": "Foto de la factura",
+                "listLabel": "Foto de la factura",
+                "formLabel": "Foto de la factura",
+                "filterLabel": "Foto de la factura",
+                "settings": {
+                    "SIZE": 20,
+                    "LIST_WIDTH": 0,
+                    "LIST_HEIGHT": 0,
+                    "MAX_SHOW_SIZE": 0,
+                    "MAX_ALLOWED_SIZE": 0,
+                    "EXTENSIONS": [],
+                    "TARGET_BLANK": "Y"
+                },
+                "upperName": "UF_CRM_20_1725893966779"
+            },
+            "ufCrm20_1725894029523": {
+                "type": "file",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": true,
+                "title": "Video (máximo 1 minuto)",
+                "listLabel": "Video (máximo 1 minuto)",
+                "formLabel": "Video (máximo 1 minuto)",
+                "filterLabel": "Video (máximo 1 minuto)",
+                "settings": {
+                    "SIZE": 20,
+                    "LIST_WIDTH": 0,
+                    "LIST_HEIGHT": 0,
+                    "MAX_SHOW_SIZE": 0,
+                    "MAX_ALLOWED_SIZE": 0,
+                    "EXTENSIONS": [],
+                    "TARGET_BLANK": "Y"
+                },
+                "upperName": "UF_CRM_20_1725894029523"
+            },
+            "ufCrm20_1725894048424": {
+                "type": "string",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": true,
+                "title": "Comentarios adicionales",
+                "listLabel": "",
+                "formLabel": "Comentarios adicionales",
+                "filterLabel": "",
+                "settings": {
+                    "SIZE": 20,
+                    "ROWS": 4,
+                    "REGEXP": "",
+                    "MIN_LENGTH": 0,
+                    "MAX_LENGTH": 0,
+                    "DEFAULT_VALUE": ""
+                },
+                "upperName": "UF_CRM_20_1725894048424"
+            },
+            "ufCrm20_1726158675626": {
+                "type": "enumeration",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": true,
+                "items": [
+                    {
+                        "ID": "7052",
+                        "VALUE": "Atlántida"
+                    },
+                    {
+                        "ID": "7054",
+                        "VALUE": "Choluteca"
+                    },
+                    {
+                        "ID": "7056",
+                        "VALUE": "Colón"
+                    },
+                    {
+                        "ID": "7058",
+                        "VALUE": "Comayagua"
+                    },
+                    {
+                        "ID": "7060",
+                        "VALUE": "Copán"
+                    },
+                    {
+                        "ID": "7062",
+                        "VALUE": "Cortés"
+                    },
+                    {
+                        "ID": "7064",
+                        "VALUE": "El Paraíso"
+                    },
+                    {
+                        "ID": "7066",
+                        "VALUE": "Francisco Morazán"
+                    },
+                    {
+                        "ID": "7068",
+                        "VALUE": "Gracias a Dios"
+                    },
+                    {
+                        "ID": "7070",
+                        "VALUE": "Intibucá"
+                    },
+                    {
+                        "ID": "7072",
+                        "VALUE": "Islas de la Bahía"
+                    },
+                    {
+                        "ID": "7074",
+                        "VALUE": "La Paz"
+                    },
+                    {
+                        "ID": "7076",
+                        "VALUE": "Lempira"
+                    },
+                    {
+                        "ID": "7078",
+                        "VALUE": "Ocotepeque"
+                    },
+                    {
+                        "ID": "7080",
+                        "VALUE": "Olancho"
+                    },
+                    {
+                        "ID": "7082",
+                        "VALUE": "Santa Bárbara"
+                    },
+                    {
+                        "ID": "7084",
+                        "VALUE": "Valle"
+                    },
+                    {
+                        "ID": "7086",
+                        "VALUE": "Yoro"
+                    }
+                ],
+                "title": "Departamentos Honduras",
+                "listLabel": "Departamentos Honduras",
+                "formLabel": "Departamentos Honduras",
+                "filterLabel": "Departamentos Honduras",
+                "settings": {
+                    "DISPLAY": "UI",
+                    "LIST_HEIGHT": 1,
+                    "CAPTION_NO_VALUE": "",
+                    "SHOW_NO_VALUE": "Y"
+                },
+                "upperName": "UF_CRM_20_1726158675626"
+            },
+            "ufCrm20_1726158837575": {
+                "type": "enumeration",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": true,
+                "items": [
+                    {
+                        "ID": "7088",
+                        "VALUE": "Ahuachapan"
+                    },
+                    {
+                        "ID": "7090",
+                        "VALUE": "Cabañas"
+                    },
+                    {
+                        "ID": "7092",
+                        "VALUE": "Chalatenango"
+                    },
+                    {
+                        "ID": "7094",
+                        "VALUE": "Cuscatlán"
+                    },
+                    {
+                        "ID": "7096",
+                        "VALUE": "La Libertad"
+                    },
+                    {
+                        "ID": "7098",
+                        "VALUE": "La Paz"
+                    },
+                    {
+                        "ID": "7100",
+                        "VALUE": "La Unión"
+                    },
+                    {
+                        "ID": "7102",
+                        "VALUE": "Morazán"
+                    },
+                    {
+                        "ID": "7104",
+                        "VALUE": "San Miguel"
+                    },
+                    {
+                        "ID": "7106",
+                        "VALUE": "San Salvador"
+                    },
+                    {
+                        "ID": "7108",
+                        "VALUE": "San Vicente"
+                    },
+                    {
+                        "ID": "7110",
+                        "VALUE": "Santa Ana"
+                    },
+                    {
+                        "ID": "7112",
+                        "VALUE": "Sonsonate"
+                    },
+                    {
+                        "ID": "7230",
+                        "VALUE": "Usulután"
+                    }
+                ],
+                "title": "Departamentos El Salvador",
+                "listLabel": "Departamentos El Salvador",
+                "formLabel": "Departamentos El Salvador",
+                "filterLabel": "Departamentos El Salvador",
+                "settings": {
+                    "DISPLAY": "UI",
+                    "LIST_HEIGHT": 1,
+                    "CAPTION_NO_VALUE": "",
+                    "SHOW_NO_VALUE": "Y"
+                },
+                "upperName": "UF_CRM_20_1726158837575"
+            },
+            "ufCrm20_1726159027081": {
+                "type": "enumeration",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": true,
+                "items": [
+                    {
+                        "ID": "7114",
+                        "VALUE": "Boaco"
+                    },
+                    {
+                        "ID": "7116",
+                        "VALUE": "Carazo"
+                    },
+                    {
+                        "ID": "7118",
+                        "VALUE": "Chinandega"
+                    },
+                    {
+                        "ID": "7120",
+                        "VALUE": "Chontales"
+                    },
+                    {
+                        "ID": "7122",
+                        "VALUE": "Costa Caribe Norte"
+                    },
+                    {
+                        "ID": "7124",
+                        "VALUE": "Costa Caribe Sur"
+                    },
+                    {
+                        "ID": "7126",
+                        "VALUE": "Estelí"
+                    },
+                    {
+                        "ID": "7128",
+                        "VALUE": "Granada"
+                    },
+                    {
+                        "ID": "7130",
+                        "VALUE": "Jinotega"
+                    },
+                    {
+                        "ID": "7132",
+                        "VALUE": "León"
+                    },
+                    {
+                        "ID": "7134",
+                        "VALUE": "Madriz"
+                    },
+                    {
+                        "ID": "7136",
+                        "VALUE": "Managua"
+                    },
+                    {
+                        "ID": "7138",
+                        "VALUE": "Masaya"
+                    },
+                    {
+                        "ID": "7140",
+                        "VALUE": "Matagalpa"
+                    },
+                    {
+                        "ID": "7142",
+                        "VALUE": "Nueva Segovia"
+                    },
+                    {
+                        "ID": "7144",
+                        "VALUE": "Río San Juan"
+                    },
+                    {
+                        "ID": "7146",
+                        "VALUE": "Rivas"
+                    }
+                ],
+                "title": "Departamentos Nicaragua",
+                "listLabel": "Departamentos Nicaragua",
+                "formLabel": "Departamentos Nicaragua",
+                "filterLabel": "Departamentos Nicaragua",
+                "settings": {
+                    "DISPLAY": "UI",
+                    "LIST_HEIGHT": 1,
+                    "CAPTION_NO_VALUE": "",
+                    "SHOW_NO_VALUE": "Y"
+                },
+                "upperName": "UF_CRM_20_1726159027081"
+            },
+            "ufCrm20_1726162181255": {
+                "type": "enumeration",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": true,
+                "items": [
+                    {
+                        "ID": "7148",
+                        "VALUE": "Consumidor final"
+                    },
+                    {
+                        "ID": "7150",
+                        "VALUE": "Usuario interno Diveco"
+                    },
+                    {
+                        "ID": "7152",
+                        "VALUE": "Distribuidor"
+                    }
+                ],
+                "title": "Usuario que completa el formulario",
+                "listLabel": "Usuario que completa el formulario",
+                "formLabel": "Usuario que completa el formulario",
+                "filterLabel": "Usuario que completa el formulario",
+                "settings": {
+                    "DISPLAY": "UI",
+                    "LIST_HEIGHT": 1,
+                    "CAPTION_NO_VALUE": "",
+                    "SHOW_NO_VALUE": "Y"
+                },
+                "upperName": "UF_CRM_20_1726162181255"
+            },
+            "ufCrm20_1726460431930": {
+                "type": "enumeration",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": true,
+                "items": [
+                    {
+                        "ID": "7156",
+                        "VALUE": "Bocas del Toro"
+                    },
+                    {
+                        "ID": "7158",
+                        "VALUE": "Chiriqui"
+                    },
+                    {
+                        "ID": "7160",
+                        "VALUE": "Coclé"
+                    },
+                    {
+                        "ID": "7162",
+                        "VALUE": "Colón"
+                    },
+                    {
+                        "ID": "7164",
+                        "VALUE": "Darién"
+                    },
+                    {
+                        "ID": "7166",
+                        "VALUE": "Herrera"
+                    },
+                    {
+                        "ID": "7168",
+                        "VALUE": "Los Santos"
+                    },
+                    {
+                        "ID": "7170",
+                        "VALUE": "Panamá"
+                    },
+                    {
+                        "ID": "7172",
+                        "VALUE": "Veraguas"
+                    }
+                ],
+                "title": "Provincias Panamá",
+                "listLabel": "Provincias Panamá",
+                "formLabel": "Provincias Panamá",
+                "filterLabel": "Provincias Panamá",
+                "settings": {
+                    "DISPLAY": "UI",
+                    "LIST_HEIGHT": 1,
+                    "CAPTION_NO_VALUE": "",
+                    "SHOW_NO_VALUE": "Y"
+                },
+                "upperName": "UF_CRM_20_1726460431930"
+            },
+            "ufCrm20_1726461333009": {
+                "type": "file",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": true,
+                "isDynamic": true,
+                "title": "Fotos",
+                "listLabel": "Fotos",
+                "formLabel": "Fotos",
+                "filterLabel": "Fotos",
+                "settings": {
+                    "SIZE": 20,
+                    "LIST_WIDTH": 0,
+                    "LIST_HEIGHT": 0,
+                    "MAX_SHOW_SIZE": 0,
+                    "MAX_ALLOWED_SIZE": 0,
+                    "EXTENSIONS": [],
+                    "TARGET_BLANK": "Y"
+                },
+                "upperName": "UF_CRM_20_1726461333009"
+            },
+            "ufCrm20_1726756836298": {
+                "type": "enumeration",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": true,
+                "items": [
+                    {
+                        "ID": "7514",
+                        "VALUE": "Agencias Way"
+                    },
+                    {
+                        "ID": "7516",
+                        "VALUE": "Almacenes Japón"
+                    },
+                    {
+                        "ID": "7518",
+                        "VALUE": "Almacenes Simán"
+                    },
+                    {
+                        "ID": "7520",
+                        "VALUE": "Almacenes Tropigas"
+                    },
+                    {
+                        "ID": "7522",
+                        "VALUE": "Ashley Furniture Homestore"
+                    },
+                    {
+                        "ID": "7524",
+                        "VALUE": "Dormilandia"
+                    },
+                    {
+                        "ID": "7526",
+                        "VALUE": "Elektra"
+                    },
+                    {
+                        "ID": "7528",
+                        "VALUE": "Gallo Más Gallo"
+                    },
+                    {
+                        "ID": "7530",
+                        "VALUE": "La Curacao"
+                    },
+                    {
+                        "ID": "7532",
+                        "VALUE": "La Económica"
+                    },
+                    {
+                        "ID": "7534",
+                        "VALUE": "La Megapaca"
+                    },
+                    {
+                        "ID": "7536",
+                        "VALUE": "Pricesmart"
+                    },
+                    {
+                        "ID": "7538",
+                        "VALUE": "Sala De Ventas Diveco"
+                    },
+                    {
+                        "ID": "7540",
+                        "VALUE": "Sears"
+                    },
+                    {
+                        "ID": "7542",
+                        "VALUE": "Sitio Web Olympia"
+                    },
+                    {
+                        "ID": "7544",
+                        "VALUE": "Sitio Web Serta"
+                    },
+                    {
+                        "ID": "7546",
+                        "VALUE": "Sleep Gallery"
+                    },
+                    {
+                        "ID": "7548",
+                        "VALUE": "Tecnofácil"
+                    },
+                    {
+                        "ID": "7550",
+                        "VALUE": "Walmart"
+                    },
+                    {
+                        "ID": "7552",
+                        "VALUE": "Otro"
+                    }
+                ],
+                "title": "Lugares de compra_Guatemala",
+                "listLabel": "",
+                "formLabel": "Lugares de compra_Guatemala",
+                "filterLabel": "",
+                "settings": {
+                    "DISPLAY": "UI",
+                    "LIST_HEIGHT": 1,
+                    "CAPTION_NO_VALUE": "",
+                    "SHOW_NO_VALUE": "Y"
+                },
+                "upperName": "UF_CRM_20_1726756836298"
+            },
+            "ufCrm20_1726757321607": {
+                "type": "date",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": true,
+                "title": "Fecha de compra",
+                "listLabel": "Fecha de compra",
+                "formLabel": "Fecha de compra",
+                "filterLabel": "Fecha de compra",
+                "settings": {
+                    "DEFAULT_VALUE": {
+                        "TYPE": "NONE",
+                        "VALUE": ""
+                    }
+                },
+                "upperName": "UF_CRM_20_1726757321607"
+            },
+            "ufCrm20_1732212848105": {
+                "type": "enumeration",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": true,
+                "items": [
+                    {
+                        "ID": "7508",
+                        "VALUE": "Confirmación de pago de reparación"
+                    },
+                    {
+                        "ID": "7510",
+                        "VALUE": "Aceptación de reparación"
+                    },
+                    {
+                        "ID": "7512",
+                        "VALUE": "Rechazo de reparación"
+                    }
+                ],
+                "title": "Decisión de cliente",
+                "listLabel": "Decisión de cliente",
+                "formLabel": "Decisión de cliente",
+                "filterLabel": "Decisión de cliente",
+                "settings": {
+                    "DISPLAY": "UI",
+                    "LIST_HEIGHT": 1,
+                    "CAPTION_NO_VALUE": "",
+                    "SHOW_NO_VALUE": "Y"
+                },
+                "upperName": "UF_CRM_20_1732212848105"
+            },
+            "ufCrm20_1732222874815": {
+                "type": "string",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": true,
+                "title": "Otro lugar de compra",
+                "listLabel": "Otro lugar de compra",
+                "formLabel": "Otro lugar de compra",
+                "filterLabel": "Otro lugar de compra",
+                "settings": {
+                    "SIZE": 20,
+                    "ROWS": 1,
+                    "REGEXP": "",
+                    "MIN_LENGTH": 0,
+                    "MAX_LENGTH": 0,
+                    "DEFAULT_VALUE": ""
+                },
+                "upperName": "UF_CRM_20_1732222874815"
+            },
+            "ufCrm20_1732223151042": {
+                "type": "enumeration",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": true,
+                "items": [
+                    {
+                        "ID": "7554",
+                        "VALUE": "Almacenes Viale"
+                    },
+                    {
+                        "ID": "7556",
+                        "VALUE": "Comercial Emanuel"
+                    },
+                    {
+                        "ID": "7558",
+                        "VALUE": "Comercial Karina"
+                    },
+                    {
+                        "ID": "7560",
+                        "VALUE": "Comercial M&M"
+                    },
+                    {
+                        "ID": "7562",
+                        "VALUE": "Comercial Pineda"
+                    },
+                    {
+                        "ID": "7564",
+                        "VALUE": "Corporación Maya"
+                    },
+                    {
+                        "ID": "7566",
+                        "VALUE": "Diunsa"
+                    },
+                    {
+                        "ID": "7568",
+                        "VALUE": "Elektra"
+                    },
+                    {
+                        "ID": "7570",
+                        "VALUE": "Gallo Más Gallo"
+                    },
+                    {
+                        "ID": "7572",
+                        "VALUE": "Hogareños"
+                    },
+                    {
+                        "ID": "7574",
+                        "VALUE": "Home Gallery"
+                    },
+                    {
+                        "ID": "7576",
+                        "VALUE": "La Curacao"
+                    },
+                    {
+                        "ID": "7578",
+                        "VALUE": "Lady Lee"
+                    },
+                    {
+                        "ID": "7580",
+                        "VALUE": "Los Cipotes"
+                    },
+                    {
+                        "ID": "7582",
+                        "VALUE": "Molineros Comercial"
+                    },
+                    {
+                        "ID": "7584",
+                        "VALUE": "Multiofertas"
+                    },
+                    {
+                        "ID": "7586",
+                        "VALUE": "Pricesmart"
+                    },
+                    {
+                        "ID": "7588",
+                        "VALUE": "Sleep Gallery"
+                    },
+                    {
+                        "ID": "7590",
+                        "VALUE": "Tropigas"
+                    },
+                    {
+                        "ID": "7592",
+                        "VALUE": "Walmart"
+                    },
+                    {
+                        "ID": "7594",
+                        "VALUE": "Otro"
+                    }
+                ],
+                "title": "Lugares de compra_Honduras",
+                "listLabel": "Lugares de compra_Honduras",
+                "formLabel": "Lugares de compra_Honduras",
+                "filterLabel": "Lugares de compra_Honduras",
+                "settings": {
+                    "DISPLAY": "UI",
+                    "LIST_HEIGHT": 1,
+                    "CAPTION_NO_VALUE": "",
+                    "SHOW_NO_VALUE": "Y"
+                },
+                "upperName": "UF_CRM_20_1732223151042"
+            },
+            "ufCrm20_1732223225335": {
+                "type": "enumeration",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": true,
+                "items": [
+                    {
+                        "ID": "7596",
+                        "VALUE": "Almacenes Tropigas"
+                    },
+                    {
+                        "ID": "7598",
+                        "VALUE": "Ejército de Nicaragua"
+                    },
+                    {
+                        "ID": "7600",
+                        "VALUE": "El Verdugo"
+                    },
+                    {
+                        "ID": "7602",
+                        "VALUE": "Gallo Más Gallo"
+                    },
+                    {
+                        "ID": "7604",
+                        "VALUE": "Grupo Andi"
+                    },
+                    {
+                        "ID": "7606",
+                        "VALUE": "La Curacao"
+                    },
+                    {
+                        "ID": "7608",
+                        "VALUE": "Maxi Pali"
+                    },
+                    {
+                        "ID": "7610",
+                        "VALUE": "Pricesmart"
+                    },
+                    {
+                        "ID": "7612",
+                        "VALUE": "Sleep Gallery"
+                    },
+                    {
+                        "ID": "7614",
+                        "VALUE": "Walmart"
+                    },
+                    {
+                        "ID": "7888",
+                        "VALUE": "GMG"
+                    },
+                    {
+                        "ID": "7890",
+                        "VALUE": "UNICOMER"
+                    },
+                    {
+                        "ID": "7892",
+                        "VALUE": "Corporación de Mercados Unidos de Nicaragua"
+                    },
+                    {
+                        "ID": "7616",
+                        "VALUE": "Otro"
+                    }
+                ],
+                "title": "Lugares de compra_Nicaragua",
+                "listLabel": "Lugares de compra_Nicaragua",
+                "formLabel": "Lugares de compra_Nicaragua",
+                "filterLabel": "Lugares de compra_Nicaragua",
+                "settings": {
+                    "DISPLAY": "UI",
+                    "LIST_HEIGHT": 1,
+                    "CAPTION_NO_VALUE": "",
+                    "SHOW_NO_VALUE": "Y"
+                },
+                "upperName": "UF_CRM_20_1732223225335"
+            },
+            "ufCrm20_1732223260654": {
+                "type": "enumeration",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": true,
+                "items": [
+                    {
+                        "ID": "7618",
+                        "VALUE": "Aliss"
+                    },
+                    {
+                        "ID": "7620",
+                        "VALUE": "Almacenes Kennedy"
+                    },
+                    {
+                        "ID": "7622",
+                        "VALUE": "Pricesmart"
+                    },
+                    {
+                        "ID": "7624",
+                        "VALUE": "Otro"
+                    }
+                ],
+                "title": "Lugares de compra_Panamá",
+                "listLabel": "Lugares de compra_Panamá",
+                "formLabel": "Lugares de compra_Panamá",
+                "filterLabel": "Lugares de compra_Panamá",
+                "settings": {
+                    "DISPLAY": "UI",
+                    "LIST_HEIGHT": 1,
+                    "CAPTION_NO_VALUE": "",
+                    "SHOW_NO_VALUE": "Y"
+                },
+                "upperName": "UF_CRM_20_1732223260654"
+            },
+            "ufCrm20_1732223346106": {
+                "type": "enumeration",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": true,
+                "items": [
+                    {
+                        "ID": "7626",
+                        "VALUE": "Agencias Way"
+                    },
+                    {
+                        "ID": "7628",
+                        "VALUE": "Almacenes Simán"
+                    },
+                    {
+                        "ID": "7630",
+                        "VALUE": "La Curacao"
+                    },
+                    {
+                        "ID": "7632",
+                        "VALUE": "Pricesmart"
+                    },
+                    {
+                        "ID": "7634",
+                        "VALUE": "Tropigas"
+                    },
+                    {
+                        "ID": "7636",
+                        "VALUE": "Walmart"
+                    },
+                    {
+                        "ID": "7638",
+                        "VALUE": "Otro"
+                    }
+                ],
+                "title": "Lugares de compra_El Salvador",
+                "listLabel": "Lugares de compra_El Salvador",
+                "formLabel": "Lugares de compra_El Salvador",
+                "filterLabel": "Lugares de compra_El Salvador",
+                "settings": {
+                    "DISPLAY": "UI",
+                    "LIST_HEIGHT": 1,
+                    "CAPTION_NO_VALUE": "",
+                    "SHOW_NO_VALUE": "Y"
+                },
+                "upperName": "UF_CRM_20_1732223346106"
+            },
+            "ufCrm20_1732223430642": {
+                "type": "enumeration",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": true,
+                "items": [
+                    {
+                        "ID": "7640",
+                        "VALUE": "Almacenes Simán"
+                    },
+                    {
+                        "ID": "7642",
+                        "VALUE": "Colchones Y Más"
+                    },
+                    {
+                        "ID": "7644",
+                        "VALUE": "Coopeguanacaste"
+                    },
+                    {
+                        "ID": "7646",
+                        "VALUE": "Don Colchón"
+                    },
+                    {
+                        "ID": "7648",
+                        "VALUE": "Gollo"
+                    },
+                    {
+                        "ID": "7650",
+                        "VALUE": "Monge"
+                    },
+                    {
+                        "ID": "7652",
+                        "VALUE": "Morforama"
+                    },
+                    {
+                        "ID": "7654",
+                        "VALUE": "Pricesmart"
+                    },
+                    {
+                        "ID": "7656",
+                        "VALUE": "Sleep Gallery"
+                    },
+                    {
+                        "ID": "7886",
+                        "VALUE": "Walmart"
+                    },
+                    {
+                        "ID": "7894",
+                        "VALUE": "Coopelasca"
+                    },
+                    {
+                        "ID": "7896",
+                        "VALUE": "La Cada de los Precios Bajos"
+                    },
+                    {
+                        "ID": "7898",
+                        "VALUE": "Mueblería Hogar Turrialbeño"
+                    },
+                    {
+                        "ID": "7900",
+                        "VALUE": "Sala de ventas Diveco"
+                    },
+                    {
+                        "ID": "7902",
+                        "VALUE": "Sitio web Luxor"
+                    },
+                    {
+                        "ID": "7904",
+                        "VALUE": "Sitio web Serta"
+                    },
+                    {
+                        "ID": "7906",
+                        "VALUE": "Harol Trejos"
+                    },
+                    {
+                        "ID": "7908",
+                        "VALUE": "Sleep Home"
+                    },
+                    {
+                        "ID": "7658",
+                        "VALUE": "Otro"
+                    }
+                ],
+                "title": "Lugares de compra_Costa Rica",
+                "listLabel": "Lugares de compra_Costa Rica",
+                "formLabel": "Lugares de compra_Costa Rica",
+                "filterLabel": "Lugares de compra_Costa Rica",
+                "settings": {
+                    "DISPLAY": "UI",
+                    "LIST_HEIGHT": 1,
+                    "CAPTION_NO_VALUE": "",
+                    "SHOW_NO_VALUE": "Y"
+                },
+                "upperName": "UF_CRM_20_1732223430642"
+            },
+            "ufCrm20_1732223739106": {
+                "type": "enumeration",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": true,
+                "items": [
+                    {
+                        "ID": "7676",
+                        "VALUE": "Blü Comfort"
+                    },
+                    {
+                        "ID": "7678",
+                        "VALUE": "Comfortex"
+                    },
+                    {
+                        "ID": "7680",
+                        "VALUE": "King Koil"
+                    },
+                    {
+                        "ID": "7682",
+                        "VALUE": "Kingsdown"
+                    },
+                    {
+                        "ID": "7684",
+                        "VALUE": "Olympia"
+                    },
+                    {
+                        "ID": "7686",
+                        "VALUE": "Palma Real"
+                    },
+                    {
+                        "ID": "7688",
+                        "VALUE": "Regina"
+                    },
+                    {
+                        "ID": "7690",
+                        "VALUE": "Serta"
+                    },
+                    {
+                        "ID": "7692",
+                        "VALUE": "Tempur"
+                    },
+                    {
+                        "ID": "7694",
+                        "VALUE": "Therapedic"
+                    }
+                ],
+                "title": "Marca de la cama_Honduras",
+                "listLabel": "Marca de la cama_Honduras",
+                "formLabel": "Marca de la cama_Honduras",
+                "filterLabel": "Marca de la cama_Honduras",
+                "settings": {
+                    "DISPLAY": "UI",
+                    "LIST_HEIGHT": 1,
+                    "CAPTION_NO_VALUE": "",
+                    "SHOW_NO_VALUE": "Y"
+                },
+                "upperName": "UF_CRM_20_1732223739106"
+            },
+            "ufCrm20_1732223810075": {
+                "type": "enumeration",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": true,
+                "items": [
+                    {
+                        "ID": "7696",
+                        "VALUE": "Blü Comfort"
+                    },
+                    {
+                        "ID": "7698",
+                        "VALUE": "Comfortex"
+                    },
+                    {
+                        "ID": "7700",
+                        "VALUE": "King Koil"
+                    },
+                    {
+                        "ID": "7702",
+                        "VALUE": "Kingsdown"
+                    },
+                    {
+                        "ID": "7704",
+                        "VALUE": "Olympia"
+                    },
+                    {
+                        "ID": "7706",
+                        "VALUE": "Palma Real"
+                    },
+                    {
+                        "ID": "7708",
+                        "VALUE": "Regina"
+                    },
+                    {
+                        "ID": "7710",
+                        "VALUE": "Serta"
+                    },
+                    {
+                        "ID": "7712",
+                        "VALUE": "Tempur"
+                    },
+                    {
+                        "ID": "7714",
+                        "VALUE": "Therapedic"
+                    }
+                ],
+                "title": "Marca de la cama_Nicaragua",
+                "listLabel": "Marca de la cama_Nicaragua",
+                "formLabel": "Marca de la cama_Nicaragua",
+                "filterLabel": "Marca de la cama_Nicaragua",
+                "settings": {
+                    "DISPLAY": "UI",
+                    "LIST_HEIGHT": 1,
+                    "CAPTION_NO_VALUE": "",
+                    "SHOW_NO_VALUE": "Y"
+                },
+                "upperName": "UF_CRM_20_1732223810075"
+            },
+            "ufCrm20_1732223848925": {
+                "type": "enumeration",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": true,
+                "items": [
+                    {
+                        "ID": "7716",
+                        "VALUE": "King Koil"
+                    },
+                    {
+                        "ID": "7718",
+                        "VALUE": "Olympia"
+                    },
+                    {
+                        "ID": "7720",
+                        "VALUE": "Therapedic"
+                    }
+                ],
+                "title": "Marca de la cama_Panamá",
+                "listLabel": "Marca de la cama_Panamá",
+                "formLabel": "Marca de la cama_Panamá",
+                "filterLabel": "Marca de la cama_Panamá",
+                "settings": {
+                    "DISPLAY": "UI",
+                    "LIST_HEIGHT": 1,
+                    "CAPTION_NO_VALUE": "",
+                    "SHOW_NO_VALUE": "Y"
+                },
+                "upperName": "UF_CRM_20_1732223848925"
+            },
+            "ufCrm20_1732223895944": {
+                "type": "enumeration",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": true,
+                "items": [
+                    {
+                        "ID": "7722",
+                        "VALUE": "Blü Comfort"
+                    },
+                    {
+                        "ID": "7724",
+                        "VALUE": "Comfortex"
+                    },
+                    {
+                        "ID": "7726",
+                        "VALUE": "King Koil"
+                    },
+                    {
+                        "ID": "7728",
+                        "VALUE": "Kingsdown"
+                    },
+                    {
+                        "ID": "7730",
+                        "VALUE": "Olympia"
+                    },
+                    {
+                        "ID": "7732",
+                        "VALUE": "Regina"
+                    },
+                    {
+                        "ID": "7734",
+                        "VALUE": "Serta"
+                    },
+                    {
+                        "ID": "7736",
+                        "VALUE": "Tempur"
+                    },
+                    {
+                        "ID": "7738",
+                        "VALUE": "Therapedic"
+                    }
+                ],
+                "title": " Marca de la cama_El Salvador",
+                "listLabel": " Marca de la cama_El Salvador",
+                "formLabel": " Marca de la cama_El Salvador",
+                "filterLabel": " Marca de la cama_El Salvador",
+                "settings": {
+                    "DISPLAY": "UI",
+                    "LIST_HEIGHT": 1,
+                    "CAPTION_NO_VALUE": "",
+                    "SHOW_NO_VALUE": "Y"
+                },
+                "upperName": "UF_CRM_20_1732223895944"
+            },
+            "ufCrm20_1732223952276": {
+                "type": "enumeration",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": true,
+                "items": [
+                    {
+                        "ID": "7740",
+                        "VALUE": "Selther"
+                    }
+                ],
+                "title": "Marca de la cama_Costa Rica_Selther",
+                "listLabel": "Marca de la cama_Costa Rica_Selther",
+                "formLabel": "Marca de la cama_Costa Rica_Selther",
+                "filterLabel": "Marca de la cama_Costa Rica_Selther",
+                "settings": {
+                    "DISPLAY": "UI",
+                    "LIST_HEIGHT": 1,
+                    "CAPTION_NO_VALUE": "",
+                    "SHOW_NO_VALUE": "Y"
+                },
+                "upperName": "UF_CRM_20_1732223952276"
+            },
+            "ufCrm20_1732223994478": {
+                "type": "enumeration",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": true,
+                "items": [
+                    {
+                        "ID": "7742",
+                        "VALUE": "King Koil"
+                    },
+                    {
+                        "ID": "7744",
+                        "VALUE": "Kingsdown"
+                    },
+                    {
+                        "ID": "7746",
+                        "VALUE": "Luxor"
+                    },
+                    {
+                        "ID": "7748",
+                        "VALUE": "Serta"
+                    },
+                    {
+                        "ID": "7750",
+                        "VALUE": "Tempur"
+                    },
+                    {
+                        "ID": "7752",
+                        "VALUE": "Therapedic"
+                    }
+                ],
+                "title": "Marca de la cama_Costa Rica_Luxor",
+                "listLabel": "Marca de la cama_Costa Rica_Luxor",
+                "formLabel": "Marca de la cama_Costa Rica_Luxor",
+                "filterLabel": "Marca de la cama_Costa Rica_Luxor",
+                "settings": {
+                    "DISPLAY": "UI",
+                    "LIST_HEIGHT": 1,
+                    "CAPTION_NO_VALUE": "",
+                    "SHOW_NO_VALUE": "Y"
+                },
+                "upperName": "UF_CRM_20_1732223994478"
+            },
+            "ufCrm20_1732224225414": {
+                "type": "enumeration",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": true,
+                "isDynamic": true,
+                "items": [
+                    {
+                        "ID": "7760",
+                        "VALUE": "Almohadas"
+                    },
+                    {
+                        "ID": "7762",
+                        "VALUE": "Protectores de colchón"
+                    },
+                    {
+                        "ID": "7764",
+                        "VALUE": "Sábanas"
+                    }
+                ],
+                "title": "Tipo de accesorios",
+                "listLabel": "Tipo de accesorios",
+                "formLabel": "Tipo de accesorios",
+                "filterLabel": "Tipo de accesorios",
+                "settings": {
+                    "DISPLAY": "CHECKBOX",
+                    "LIST_HEIGHT": 1,
+                    "CAPTION_NO_VALUE": "",
+                    "SHOW_NO_VALUE": "Y"
+                },
+                "upperName": "UF_CRM_20_1732224225414"
+            },
+            "ufCrm20_1732224342500": {
+                "type": "string",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": true,
+                "title": "Nombre usuario interno ",
+                "listLabel": "",
+                "formLabel": "Nombre usuario interno ",
+                "filterLabel": "",
+                "settings": {
+                    "SIZE": 20,
+                    "ROWS": 1,
+                    "REGEXP": "",
+                    "MIN_LENGTH": 0,
+                    "MAX_LENGTH": 0,
+                    "DEFAULT_VALUE": ""
+                },
+                "upperName": "UF_CRM_20_1732224342500"
+            },
+            "ufCrm20_1732224922447": {
+                "type": "enumeration",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": true,
+                "isDynamic": true,
+                "items": [
+                    {
+                        "ID": "7766",
+                        "VALUE": "Tela rasgada"
+                    },
+                    {
+                        "ID": "7768",
+                        "VALUE": "Hundimiento menor a 1 1/2 pulgada"
+                    },
+                    {
+                        "ID": "7770",
+                        "VALUE": "Ruido"
+                    },
+                    {
+                        "ID": "7772",
+                        "VALUE": "Daño unidad resortal"
+                    },
+                    {
+                        "ID": "7774",
+                        "VALUE": "Daño marco perimetral (orillas de cama)"
+                    },
+                    {
+                        "ID": "7776",
+                        "VALUE": "Bordes descocidos"
+                    },
+                    {
+                        "ID": "7778",
+                        "VALUE": "Madera quebrada en base"
+                    },
+                    {
+                        "ID": "7780",
+                        "VALUE": "Mal olor"
+                    },
+                    {
+                        "ID": "7782",
+                        "VALUE": "Plaga"
+                    },
+                    {
+                        "ID": "7784",
+                        "VALUE": "Manchas"
+                    },
+                    {
+                        "ID": "7786",
+                        "VALUE": "Capa superior floja"
+                    },
+                    {
+                        "ID": "7788",
+                        "VALUE": "Otro"
+                    }
+                ],
+                "title": "Tipo de inconveniente",
+                "listLabel": "Tipo de inconveniente",
+                "formLabel": "Tipo de inconveniente",
+                "filterLabel": "Tipo de inconveniente",
+                "settings": {
+                    "DISPLAY": "CHECKBOX",
+                    "LIST_HEIGHT": 1,
+                    "CAPTION_NO_VALUE": "",
+                    "SHOW_NO_VALUE": "Y"
+                },
+                "upperName": "UF_CRM_20_1732224922447"
+            },
+            "ufCrm20_1732224935051": {
+                "type": "string",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": true,
+                "title": "Otro inconveniente",
+                "listLabel": "Otro inconveniente",
+                "formLabel": "Otro inconveniente",
+                "filterLabel": "Otro inconveniente",
+                "settings": {
+                    "SIZE": 20,
+                    "ROWS": 1,
+                    "REGEXP": "",
+                    "MIN_LENGTH": 0,
+                    "MAX_LENGTH": 0,
+                    "DEFAULT_VALUE": ""
+                },
+                "upperName": "UF_CRM_20_1732224935051"
+            },
+            "ufCrm20_1732228156595": {
+                "type": "string",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": true,
+                "title": "Número de factura",
+                "listLabel": "Número de factura",
+                "formLabel": "Número de factura",
+                "filterLabel": "Número de factura",
+                "settings": {
+                    "SIZE": 20,
+                    "ROWS": 1,
+                    "REGEXP": "",
+                    "MIN_LENGTH": 0,
+                    "MAX_LENGTH": 0,
+                    "DEFAULT_VALUE": ""
+                },
+                "upperName": "UF_CRM_20_1732228156595"
+            },
+            "ufCrm20_1732285306286": {
+                "type": "enumeration",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": true,
+                "items": [
+                    {
+                        "ID": "7790",
+                        "VALUE": "Sí"
+                    },
+                    {
+                        "ID": "7792",
+                        "VALUE": "No"
+                    }
+                ],
+                "title": "Registro factura",
+                "listLabel": "Registro factura",
+                "formLabel": "Registro factura",
+                "filterLabel": "Registro factura",
+                "settings": {
+                    "DISPLAY": "UI",
+                    "LIST_HEIGHT": 1,
+                    "CAPTION_NO_VALUE": "",
+                    "SHOW_NO_VALUE": "Y"
+                },
+                "upperName": "UF_CRM_20_1732285306286"
+            },
+            "ufCrm20_1732285322378": {
+                "type": "enumeration",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": true,
+                "items": [
+                    {
+                        "ID": "7794",
+                        "VALUE": "Sí"
+                    },
+                    {
+                        "ID": "7796",
+                        "VALUE": "No"
+                    }
+                ],
+                "title": "Registro video",
+                "listLabel": "Registro video",
+                "formLabel": "Registro video",
+                "filterLabel": "Registro video",
+                "settings": {
+                    "DISPLAY": "UI",
+                    "LIST_HEIGHT": 1,
+                    "CAPTION_NO_VALUE": "",
+                    "SHOW_NO_VALUE": "Y"
+                },
+                "upperName": "UF_CRM_20_1732285322378"
+            },
+            "ufCrm20_1732285338891": {
+                "type": "enumeration",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": true,
+                "items": [
+                    {
+                        "ID": "7798",
+                        "VALUE": "Sí"
+                    },
+                    {
+                        "ID": "7800",
+                        "VALUE": "No"
+                    }
+                ],
+                "title": "Registro más archivos",
+                "listLabel": "Registro más archivos",
+                "formLabel": "Registro más archivos",
+                "filterLabel": "Registro más archivos",
+                "settings": {
+                    "DISPLAY": "UI",
+                    "LIST_HEIGHT": 1,
+                    "CAPTION_NO_VALUE": "",
+                    "SHOW_NO_VALUE": "Y"
+                },
+                "upperName": "UF_CRM_20_1732285338891"
+            },
+            "ufCrm20_1732489879911": {
+                "type": "enumeration",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": true,
+                "items": [
+                    {
+                        "ID": "7802",
+                        "VALUE": "Cambio por garantía / Cargo manufactura"
+                    },
+                    {
+                        "ID": "7804",
+                        "VALUE": "Cambio por servicio / Cargo comercial"
+                    },
+                    {
+                        "ID": "7806",
+                        "VALUE": "Cambio por servicio / Cargo manufactura"
+                    },
+                    {
+                        "ID": "7808",
+                        "VALUE": "Reparación por garantía / Cargo manufactura"
+                    },
+                    {
+                        "ID": "7810",
+                        "VALUE": "Reparación por servicio / Cargo comercial"
+                    },
+                    {
+                        "ID": "7812",
+                        "VALUE": "Reparación por servicio / Cargo manufactura"
+                    },
+                    {
+                        "ID": "7814",
+                        "VALUE": "Servicio facturado"
+                    },
+                    {
+                        "ID": "7816",
+                        "VALUE": "No se reparó"
+                    }
+                ],
+                "title": "Tipo de servicio",
+                "listLabel": "Tipo de servicio",
+                "formLabel": "Tipo de servicio",
+                "filterLabel": "Tipo de servicio",
+                "settings": {
+                    "DISPLAY": "UI",
+                    "LIST_HEIGHT": 1,
+                    "CAPTION_NO_VALUE": "",
+                    "SHOW_NO_VALUE": "Y"
+                },
+                "upperName": "UF_CRM_20_1732489879911"
+            },
+            "ufCrm20_1732489933579": {
+                "type": "date",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": true,
+                "title": "Factura a abonar",
+                "listLabel": "Factura a abonar",
+                "formLabel": "Factura a abonar",
+                "filterLabel": "Factura a abonar",
+                "settings": {
+                    "DEFAULT_VALUE": {
+                        "TYPE": "NONE",
+                        "VALUE": ""
+                    }
+                },
+                "upperName": "UF_CRM_20_1732489933579"
+            },
+            "ufCrm20_1732489941539": {
+                "type": "date",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": true,
+                "title": "Fecha de factura",
+                "listLabel": "Fecha de factura",
+                "formLabel": "Fecha de factura",
+                "filterLabel": "Fecha de factura",
+                "settings": {
+                    "DEFAULT_VALUE": {
+                        "TYPE": "NONE",
+                        "VALUE": ""
+                    }
+                },
+                "upperName": "UF_CRM_20_1732489941539"
+            },
+            "ufCrm20_1732489950795": {
+                "type": "string",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": true,
+                "title": "RMA",
+                "listLabel": "RMA",
+                "formLabel": "RMA",
+                "filterLabel": "RMA",
+                "settings": {
+                    "SIZE": 20,
+                    "ROWS": 1,
+                    "REGEXP": "",
+                    "MIN_LENGTH": 0,
+                    "MAX_LENGTH": 0,
+                    "DEFAULT_VALUE": ""
+                },
+                "upperName": "UF_CRM_20_1732489950795"
+            },
+            "ufCrm20_1732489965912": {
+                "type": "money",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": true,
+                "title": "Monto de devolución",
+                "listLabel": "Monto de devolución",
+                "formLabel": "Monto de devolución",
+                "filterLabel": "Monto de devolución",
+                "settings": {
+                    "DEFAULT_VALUE": ""
+                },
+                "upperName": "UF_CRM_20_1732489965912"
+            },
+            "ufCrm20_1732489993286": {
+                "type": "double",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": true,
+                "title": "No. de pedido",
+                "listLabel": "No. de pedido",
+                "formLabel": "No. de pedido",
+                "filterLabel": "No. de pedido",
+                "settings": {
+                    "PRECISION": 2,
+                    "SIZE": 20,
+                    "MIN_VALUE": 0,
+                    "MAX_VALUE": 0,
+                    "DEFAULT_VALUE": null
+                },
+                "upperName": "UF_CRM_20_1732489993286"
+            },
+            "ufCrm20_1732490056837": {
+                "type": "date",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": true,
+                "title": "Fecha real de cierre",
+                "listLabel": "Fecha real de cierre",
+                "formLabel": "Fecha real de cierre",
+                "filterLabel": "Fecha real de cierre",
+                "settings": {
+                    "DEFAULT_VALUE": {
+                        "TYPE": "NONE",
+                        "VALUE": ""
+                    }
+                },
+                "upperName": "UF_CRM_20_1732490056837"
+            },
+            "ufCrm20_1732490069485": {
+                "type": "string",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": true,
+                "title": "Status DPR",
+                "listLabel": "Status DPR",
+                "formLabel": "Status DPR",
+                "filterLabel": "Status DPR",
+                "settings": {
+                    "SIZE": 20,
+                    "ROWS": 1,
+                    "REGEXP": "",
+                    "MIN_LENGTH": 0,
+                    "MAX_LENGTH": 0,
+                    "DEFAULT_VALUE": ""
+                },
+                "upperName": "UF_CRM_20_1732490069485"
+            },
+            "ufCrm20_1732490124": {
+                "type": "string",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": true,
+                "title": "Comentarios CSA",
+                "listLabel": "",
+                "formLabel": "Comentarios CSA",
+                "filterLabel": "",
+                "settings": {
+                    "SIZE": 20,
+                    "ROWS": 6,
+                    "REGEXP": "",
+                    "MIN_LENGTH": 0,
+                    "MAX_LENGTH": 0,
+                    "DEFAULT_VALUE": ""
+                },
+                "upperName": "UF_CRM_20_1732490124"
+            },
+            "ufCrm20_1732586113641": {
+                "type": "string",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": true,
+                "title": "Nombre completo_ayudante",
+                "listLabel": "Nombre completo_ayudante",
+                "formLabel": "Nombre completo_ayudante",
+                "filterLabel": "Nombre completo_ayudante",
+                "settings": {
+                    "SIZE": 20,
+                    "ROWS": 1,
+                    "REGEXP": "",
+                    "MIN_LENGTH": 0,
+                    "MAX_LENGTH": 0,
+                    "DEFAULT_VALUE": ""
+                },
+                "upperName": "UF_CRM_20_1732586113641"
+            },
+            "ufCrm20_1732599001432": {
+                "type": "enumeration",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": true,
+                "items": [
+                    {
+                        "ID": "7830",
+                        "VALUE": "Guarda tus datos (futuras garantías)"
+                    },
+                    {
+                        "ID": "7832",
+                        "VALUE": "Registra tu caso de garantía"
+                    }
+                ],
+                "title": "Inicio de proceso",
+                "listLabel": "Inicio de proceso",
+                "formLabel": "Inicio de proceso",
+                "filterLabel": "Inicio de proceso",
+                "settings": {
+                    "DISPLAY": "UI",
+                    "LIST_HEIGHT": 1,
+                    "CAPTION_NO_VALUE": "",
+                    "SHOW_NO_VALUE": "Y"
+                },
+                "upperName": "UF_CRM_20_1732599001432"
+            },
+            "ufCrm20_1732673572593": {
+                "type": "enumeration",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": true,
+                "items": [
+                    {
+                        "ID": "7834",
+                        "VALUE": "Sí"
+                    },
+                    {
+                        "ID": "7836",
+                        "VALUE": "No"
+                    }
+                ],
+                "title": "Pieza recolectada",
+                "listLabel": "Pieza recolectada",
+                "formLabel": "Pieza recolectada",
+                "filterLabel": "Pieza recolectada",
+                "settings": {
+                    "DISPLAY": "UI",
+                    "LIST_HEIGHT": 1,
+                    "CAPTION_NO_VALUE": "",
+                    "SHOW_NO_VALUE": "Y"
+                },
+                "upperName": "UF_CRM_20_1732673572593"
+            },
+            "ufCrm20_1732673607174": {
+                "type": "string",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": true,
+                "title": "Dirección de recolecta",
+                "listLabel": "Dirección de recolecta",
+                "formLabel": "Dirección de recolecta",
+                "filterLabel": "Dirección de recolecta",
+                "settings": {
+                    "SIZE": 20,
+                    "ROWS": 1,
+                    "REGEXP": "",
+                    "MIN_LENGTH": 0,
+                    "MAX_LENGTH": 0,
+                    "DEFAULT_VALUE": ""
+                },
+                "upperName": "UF_CRM_20_1732673607174"
+            },
+            "ufCrm20_1737607627361": {
+                "type": "string",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": true,
+                "title": "ID contacto",
+                "listLabel": "ID contacto",
+                "formLabel": "ID contacto",
+                "filterLabel": "ID contacto",
+                "settings": {
+                    "SIZE": 20,
+                    "ROWS": 1,
+                    "REGEXP": "",
+                    "MIN_LENGTH": 0,
+                    "MAX_LENGTH": 0,
+                    "DEFAULT_VALUE": ""
+                },
+                "upperName": "UF_CRM_20_1737607627361"
+            },
+            "ufCrm20_1737607638627": {
+                "type": "string",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": true,
+                "title": "Número cliente",
+                "listLabel": "Número cliente",
+                "formLabel": "Número cliente",
+                "filterLabel": "Número cliente",
+                "settings": {
+                    "SIZE": 20,
+                    "ROWS": 1,
+                    "REGEXP": "",
+                    "MIN_LENGTH": 0,
+                    "MAX_LENGTH": 0,
+                    "DEFAULT_VALUE": ""
+                },
+                "upperName": "UF_CRM_20_1737607638627"
+            },
+            "ufCrm20_1743686114724": {
+                "type": "string",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": true,
+                "title": "Resolución",
+                "listLabel": "Resolución",
+                "formLabel": "Resolución",
+                "filterLabel": "Resolución",
+                "settings": {
+                    "SIZE": 20,
+                    "ROWS": 1,
+                    "REGEXP": "",
+                    "MIN_LENGTH": 0,
+                    "MAX_LENGTH": 0,
+                    "DEFAULT_VALUE": ""
+                },
+                "upperName": "UF_CRM_20_1743686114724"
+            },
+            "ufCrm20_1743686142290": {
+                "type": "date",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": true,
+                "title": "Fecha de vencimiento DPR",
+                "listLabel": "Fecha de vencimiento DPR",
+                "formLabel": "Fecha de vencimiento DPR",
+                "filterLabel": "Fecha de vencimiento DPR",
+                "settings": {
+                    "DEFAULT_VALUE": {
+                        "TYPE": "NONE",
+                        "VALUE": ""
+                    }
+                },
+                "upperName": "UF_CRM_20_1743686142290"
+            },
+            "ufCrm20_1743686644091": {
+                "type": "string",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": true,
+                "title": "Diagnóstico",
+                "listLabel": "Diagnóstico",
+                "formLabel": "Diagnóstico",
+                "filterLabel": "Diagnóstico",
+                "settings": {
+                    "SIZE": 20,
+                    "ROWS": 1,
+                    "REGEXP": "",
+                    "MIN_LENGTH": 0,
+                    "MAX_LENGTH": 0,
+                    "DEFAULT_VALUE": ""
+                },
+                "upperName": "UF_CRM_20_1743686644091"
+            },
+            "ufCrm20_1763483311547": {
+                "type": "enumeration",
+                "isRequired": false,
+                "isReadOnly": false,
+                "isImmutable": false,
+                "isMultiple": false,
+                "isDynamic": true,
+                "items": [
+                    {
+                        "ID": "15016",
+                        "VALUE": "CAMBIO POR SERVICIO"
+                    },
+                    {
+                        "ID": "15018",
+                        "VALUE": "CAMBIO POR GARANTÍA"
+                    },
+                    {
+                        "ID": "15020",
+                        "VALUE": "RESTAURACIÓN POR GARANTÍA"
+                    },
+                    {
+                        "ID": "15022",
+                        "VALUE": "RESTAURACIÓN POR SERVICIO"
+                    },
+                    {
+                        "ID": "15024",
+                        "VALUE": "RESTAURACIÓN POR COSTO"
+                    }
+                ],
+                "title": "SERVICIO AUTORIZADO",
+                "listLabel": "SERVICIO AUTORIZADO",
+                "formLabel": "SERVICIO AUTORIZADO",
+                "filterLabel": "SERVICIO AUTORIZADO",
+                "settings": {
+                    "DISPLAY": "LIST",
+                    "LIST_HEIGHT": 1,
+                    "CAPTION_NO_VALUE": "",
+                    "SHOW_NO_VALUE": "Y"
+                },
+                "upperName": "UF_CRM_20_1763483311547"
+            }
+        }
+    },
+    "time": {
+        "start": 1764027756,
+        "finish": 1764027756.215859,
+        "duration": 0.21585893630981445,
+        "processing": 0,
+        "date_start": "2025-11-25T02:42:36+03:00",
+        "date_finish": "2025-11-25T02:42:36+03:00",
+        "operating_reset_at": 1764028356,
+        "operating": 0
+    }
+}
